@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Kasir</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+<div class="login-box">
+  <h2>MITRA BERKAH</h2>
+  <p>Masukkan PIN 6 Digit</p>
+
+  <input id="pin" type="password" maxlength="6" inputmode="numeric">
+  <button onclick="login()">MASUK</button>
+
+  <div id="error"></div>
+</div>
+
+<script src="js/db/schema.js"></script>
+<script src="js/core/utils.js"></script>
+<script src="js/core/auth.js"></script>
+</body>
+</html>
